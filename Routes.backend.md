@@ -11,19 +11,20 @@
 
 ## **Users**
 ##### Get
-      */api/users   -   get current user info
+      */api/users/  -   get all users
+      */api/users/<int:uid>   -   get user by user_id
       */api/users/<int:uid>/events   -   get events hosted by a user.
       */api/users/<int:uid>/registrations   -   get user registrations by user_id.
-
+      
 ##### PATCH / *DELETE
       /api/users/<int:id>   -   update or delete a user record
 
 
 ## **Events**
 ##### GET
-      /api/events/   -   get all events
-      /api/events/<int:eid>   -   get single event by event_id
-      /api/events/<int:eid>/<int:cid>   -   get events by category
+      */api/events/   -   get all events
+      */api/events/<int:eid>   -   get single event by event_id
+      /api/events/<int:eid>/comments/   -   get comments on an event event_id
 
 ##### POST
       /api/events   -   post a new event
@@ -34,7 +35,7 @@
 
 ## **Registration**
 ##### GET
-      /api/registration   -   get registrations
+      /api/registrations   -   get all registrations
 
 
 ##### POST
@@ -43,13 +44,14 @@
 ##### DELETE
       /api/registration/<int:rid>   -   drop a user from event registry
 
-## **Comments**
+## **Categories**
 ##### GET
-      /api/comments/<int:eid>   -   get comments by event_id
-      /api/comments/<int:uid>   -   get comments by user_id
+      /api/categories/   -   get categories
+      /api/categories/<int:cid>   -   get category by category_id
+      /api/categories/<int:cid>/events   -   get all events in a category
 
 ##### POST
-      /api/comments/<int:uid>/<int:eid>   -   post user comment on event page
+      /api/comments/<int:cid>/<int:eid>   -   post user comment on event page
 
 ##### PATCH / DELETE
-      /api/comments/<int:uid>/<int:eid>   -   edit or delete a comment
+      /api/comments/<int:cid>/   -   edit or delete a comment
