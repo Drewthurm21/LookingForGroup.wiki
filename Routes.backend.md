@@ -2,21 +2,21 @@
 
 ## **Auth**
 ##### GET
-      /api/auth/logout   -   log out current user
-      /api/auth/unauthorized   -   handle errors on auth failure
+      */api/auth/logout   -   log out current user
+      */api/auth/unauthorized   -   handle errors on auth failure
 
 ##### POST
-      /api/auth/login   -   authorize current user
-      /api/auth/signup   -   authenticate a new user
+      */api/auth/login   -   authorize current user
+      */api/auth/signup   -   authenticate a new user
 
 ## **Users**
 ##### Get
-      /api/user   -   get current user info
-      /api/user/<int:uid>/events   -   get events hosted by a user.
-      /api/user/<int:uid>/registrations   -   get user registrations by user_id.
+      */api/users   -   get current user info
+      */api/users/<int:uid>/events   -   get events hosted by a user.
+      */api/users/<int:uid>/registrations   -   get user registrations by user_id.
 
-##### PATCH / DELETE
-      /api/user/<int:id>   -   update or delete a user record
+##### PATCH / *DELETE
+      /api/users/<int:id>   -   update or delete a user record
 
 
 ## **Events**
